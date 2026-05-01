@@ -61,6 +61,9 @@ nav>div>h1{
 nav>div>h1>span{
     color: #FF5400;
 }
+nav .hamburgar{
+    display: none;
+}
 nav>ul{
     display: flex;
     gap: 5px;
